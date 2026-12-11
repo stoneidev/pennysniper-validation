@@ -1,9 +1,9 @@
 {
-  "last_fetch": "2026-12-10T21:41:49.222898",
-  "universe_size": 1467,
-  "n_full_fetches": 11,
-  "n_incremental": 1456,
-  "n_skipped_pricerange": 1773,
-  "n_failed": 22,
+  "last_fetch": "2026-12-11T22:37:17.085678",
+  "universe_size": 1472,
+  "n_full_fetches": 4,
+  "n_incremental": 1468,
+  "n_skipped_pricerange": 1772,
+  "n_failed": 17,
   "n_cached_unchanged": 0
 }
